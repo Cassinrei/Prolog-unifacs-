@@ -859,4 +859,131 @@ banda_rock_do_continente(Banda, Continente) :-
 % banda_de_familia_linguistica_e_continente(Banda, Familia, Continente).
 banda_de_familia_linguistica_e_continente(Banda, Familia, Continente) :-
     banda_e_familia_linguistica(Banda, Familia),
-    banda_do_continente(Banda, Continente).
+    banda_do_continente(Banda,u Continente). 
+
+    ##CARACTERÍSTICAS DO BANCO DE CONHECIMENTO EM PROLOG
+
+1. Banda cadastrada
+Predicado: banda(Banda).
+
+2.País de origem
+Predicado: pais_origem(Banda, Pais).
+
+3. Gênero musical
+Predicado: genero(Banda, Genero).
+
+4. Década de surgimento
+Predicado: decada_surgimento(Banda, Decada).
+
+5. Continente
+Predicado: continente(Pais, Continente).
+
+6. Regime político
+Predicado: regime_politico(Pais, Regime).
+
+7. Bloco geopolítico
+Predicado: bloco_geopolitico(Pais, Bloco).
+
+8. Contexto histórico-musical
+Predicado: contexto_historico_musical(Banda, Contexto).
+
+9. Relação geopolítica
+Predicado: relacao_geopolitica(Banda, Tema).
+
+10. Idioma oficial do país
+Predicado: idioma_oficial(Pais, Idioma).
+
+11. Idioma musical da banda
+Predicado: idioma_musical(Banda, Idioma).
+
+12. Família linguística
+Predicado: familia_linguistica(Idioma, Familia).
+
+13. Alfabeto ou sistema de escrita
+Predicado: alfabeto(Idioma, Alfabeto).
+
+REGRAS DE CRUZAMENTO
+
+14. Banda por gênero
+Predicado: banda_do_genero(Banda, Genero).
+
+15. Banda por país
+Predicado: banda_do_pais(Banda, Pais).
+
+16. Banda por década
+Predicado: banda_da_decada(Banda, Decada).
+
+17. Banda por continente
+Predicado: banda_do_continente(Banda, Continente).
+
+18. Banda por bloco geopolítico
+Predicado: banda_de_bloco_geopolitico(Banda, Bloco).
+
+19. Banda por regime político
+Predicado: banda_de_regime_politico(Banda, Regime).
+
+20. Banda e idioma oficial do país
+Predicado: banda_e_idioma_oficial(Banda, Idioma).
+
+21. Banda que canta no idioma oficial do país
+Predicado: banda_canta_no_idioma_oficial(Banda).
+
+22. Banda que canta em idioma diferente do oficial
+Predicado: banda_canta_em_idioma_diferente_do_oficial(Banda, Idioma).
+
+23. Banda multilíngue
+Predicado: banda_multilingue(Banda).
+
+24. Banda que usa inglês como idioma musical
+Predicado: usa_ingles_como_idioma_musical(Banda).
+
+25. Banda e família linguística
+Predicado: banda_e_familia_linguistica(Banda, Familia).
+
+26. Banda e alfabeto
+Predicado: banda_e_alfabeto(Banda, Alfabeto).
+
+27. Bandas do mesmo país
+Predicado: bandas_mesmo_pais(Banda1, Banda2, Pais).
+
+28. Bandas do mesmo gênero
+Predicado: bandas_mesmo_genero(Banda1, Banda2, Genero).
+
+29. Bandas do mesmo idioma
+Predicado: bandas_mesmo_idioma(Banda1, Banda2, Idioma).
+
+30. Banda híbrida, com mais de um gênero
+Predicado: banda_hibrida(Banda).
+
+31. Banda com contexto geopolítico
+Predicado: banda_com_contexto_geopolitico(Banda, Contexto, Tema).
+
+32. Banda brasileira por gênero
+Predicado: banda_brasileira_do_genero(Banda, Genero).
+
+33. Banda latino-americana
+Predicado: banda_latinoamericana(Banda).
+
+34. Banda europeia que canta em inglês
+Predicado: banda_europeia_que_canta_ingles(Banda).
+
+35. Banda asiática multilíngue
+Predicado: banda_asiatica_multilingue(Banda).
+
+36. Banda de país do G7 que canta inglês
+Predicado: banda_de_pais_do_g7_que_canta_ingles(Banda).
+
+37. Banda com soft power
+Predicado: banda_com_soft_power(Banda).
+
+38. Banda relacionada à diplomacia cultural
+Predicado: banda_de_diplomacia_cultural(Banda).
+
+39. Banda relacionada à crítica social ou política
+Predicado: banda_de_critica_social_ou_politica(Banda).
+
+40. Banda de rock por continente
+Predicado: banda_rock_do_continente(Banda, Continente).
+
+41. Banda por família linguística e continente
+Predicado: banda_de_familia_linguistica_e_continente(Banda, Familia, Continente).
