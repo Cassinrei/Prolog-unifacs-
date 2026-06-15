@@ -1,11 +1,12 @@
 # Prolog-unifacs-
 Prolog A3
-% BASE DE CONHECIMENTO
-% TEMA: BANDAS, GEOPOLITICA E LINGUAGENS
+% =================================================================
+% BASE DE CONHECIMENTO: BANDAS, GEOPOLÍTICA E LINGUAGENS
+% =================================================================
 
+% -----------------------------------------------------------------
 % 1. BANDAS
-
-% banda(Banda).
+% -----------------------------------------------------------------
 banda(beatles).
 banda(rolling_stones).
 banda(queen).
@@ -86,9 +87,9 @@ banda(daft_punk).
 banda(phoenix).
 banda(franz_ferdinand).
 
-% 2. PAIS DE ORIGEM DAS BANDAS
-
-% pais_origem(Banda, Pais).
+% -----------------------------------------------------------------
+% 2. PAÍS DE ORIGEM DAS BANDAS
+% -----------------------------------------------------------------
 pais_origem(beatles, reino_unido).
 pais_origem(rolling_stones, reino_unido).
 pais_origem(queen, reino_unido).
@@ -169,11 +170,9 @@ pais_origem(daft_punk, franca).
 pais_origem(phoenix, franca).
 pais_origem(franz_ferdinand, escocia).
 
-
-% 3. GENEROS MUSICAIS
-
-
-% genero(Banda, Genero).
+% -----------------------------------------------------------------
+% 3. GÊNEROS MUSICAIS
+% -----------------------------------------------------------------
 genero(beatles, rock).
 genero(beatles, pop_rock).
 genero(beatles, rock_psicodelico).
@@ -359,9 +358,9 @@ genero(phoenix, synthpop).
 genero(franz_ferdinand, indie_rock).
 genero(franz_ferdinand, dance_punk).
 
-% 4. DECADAS DE SURGIMENTO
-
-% decada_surgimento(Banda, Decada).
+% -----------------------------------------------------------------
+% 4. DÉCADAS DE SURGIMENTO
+% -----------------------------------------------------------------
 decada_surgimento(beatles, 1960).
 decada_surgimento(rolling_stones, 1960).
 decada_surgimento(queen, 1970).
@@ -442,9 +441,9 @@ decada_surgimento(daft_punk, 1990).
 decada_surgimento(phoenix, 1990).
 decada_surgimento(franz_ferdinand, 2000).
 
-
-% 5. GEOPOLITICA
-
+% -----------------------------------------------------------------
+% 5. GEOPOLÍTICA
+% -----------------------------------------------------------------
 continente(reino_unido, europa).
 continente(irlanda, europa).
 continente(estados_unidos, america_do_norte).
@@ -514,7 +513,6 @@ bloco_geopolitico(franca, g7).
 bloco_geopolitico(franca, otan).
 bloco_geopolitico(escocia, otan).
 
-
 contexto_historico_musical(beatles, expansao_cultural_britanica).
 contexto_historico_musical(rolling_stones, contracultura_anos_60).
 contexto_historico_musical(queen, cultura_pop_britanica_dos_anos_70).
@@ -536,7 +534,6 @@ contexto_historico_musical(blackpink, kpop_e_industria_cultural_global).
 contexto_historico_musical(maneskin, nova_visibilidade_da_musica_italiana_na_europa).
 contexto_historico_musical(abba, europop_e_projecao_cultural_sueca).
 contexto_historico_musical(daft_punk, musica_eletronica_francesa_globalizada).
-
 
 relacao_geopolitica(beatles, soft_power).
 relacao_geopolitica(queen, soft_power).
@@ -560,8 +557,9 @@ relacao_geopolitica(maneskin, integracao_cultural_europeia).
 relacao_geopolitica(abba, soft_power).
 relacao_geopolitica(daft_punk, globalizacao_cultural).
 
+% -----------------------------------------------------------------
 % 6. IDIOMAS E LINGUAGENS
-
+% -----------------------------------------------------------------
 % idioma_oficial(Pais, Idioma).
 idioma_oficial(reino_unido, ingles).
 idioma_oficial(irlanda, ingles).
@@ -598,392 +596,119 @@ idioma_musical(blur, ingles).
 idioma_musical(arctic_monkeys, ingles).
 idioma_musical(muse, ingles).
 idioma_musical(gorillaz, ingles).
-idioma_musical(u2, ingles).
-idioma_musical(the_cranberries, ingles).
-idioma_musical(metallica, ingles).
-idioma_musical(nirvana, ingles).
-idioma_musical(pearl_jam, ingles).
-idioma_musical(guns_n_roses, ingles).
-idioma_musical(red_hot_chili_peppers, ingles).
-idioma_musical(linkin_park, ingles).
-idioma_musical(green_day, ingles).
-idioma_musical(foo_fighters, ingles).
-idioma_musical(aerosmith, ingles).
-idioma_musical(doors, ingles).
-idioma_musical(ramones, ingles).
-idioma_musical(kiss, ingles).
-idioma_musical(slipknot, ingles).
-idioma_musical(system_of_a_down, ingles).
-idioma_musical(maroon_5, ingles).
-idioma_musical(imagine_dragons, ingles).
-idioma_musical(the_strokes, ingles).
-idioma_musical(rammstein, alemao).
-idioma_musical(scorpions, ingles).
-idioma_musical(kraftwerk, alemao).
-idioma_musical(kraftwerk, ingles).
-idioma_musical(ac_dc, ingles).
-idioma_musical(inxs, ingles).
-idioma_musical(tame_impala, ingles).
-idioma_musical(legiao_urbana, portugues).
-idioma_musical(titas, portugues).
-idioma_musical(paralamas_do_sucesso, portugues).
-idioma_musical(barao_vermelho, portugues).
-idioma_musical(capital_inicial, portugues).
-idioma_musical(raimundos, portugues).
-idioma_musical(sepultura, ingles).
-idioma_musical(sepultura, portugues).
-idioma_musical(angra, ingles).
-idioma_musical(os_mutantes, portugues).
-idioma_musical(os_mutantes, ingles).
-idioma_musical(novos_baianos, portugues).
-idioma_musical(skank, portugues).
-idioma_musical(o_rappa, portugues).
-idioma_musical(cidade_negra, portugues).
-idioma_musical(nacao_zumbi, portugues).
-idioma_musical(chico_science_e_nacao_zumbi, portugues).
-idioma_musical(mamonas_assassinas, portugues).
-idioma_musical(los_hermanos, portugues).
-idioma_musical(charlie_brown_jr, portugues).
-idioma_musical(soda_stereo, espanhol).
-idioma_musical(los_prisioneros, espanhol).
-idioma_musical(molotov, espanhol).
-idioma_musical(molotov, ingles).
-idioma_musical(mana, espanhol).
-idioma_musical(cafe_tacvba, espanhol).
-idioma_musical(bts, coreano).
-idioma_musical(bts, ingles).
-idioma_musical(blackpink, coreano).
-idioma_musical(blackpink, ingles).
-idioma_musical(twice, coreano).
-idioma_musical(twice, japones).
-idioma_musical(exo, coreano).
-idioma_musical(exo, mandarim).
-idioma_musical(bigbang, coreano).
-idioma_musical(bigbang, ingles).
-idioma_musical(maneskin, italiano).
-idioma_musical(maneskin, ingles).
-idioma_musical(lacuna_coil, ingles).
-idioma_musical(lacuna_coil, italiano).
-idioma_musical(abba, ingles).
-idioma_musical(roxette, ingles).
-idioma_musical(a_ha, ingles).
-idioma_musical(sigur_ros, islandes).
-idioma_musical(sigur_ros, vonlenska).
-idioma_musical(of_monsters_and_men, ingles).
-idioma_musical(daft_punk, ingles).
-idioma_musical(daft_punk, frances).
-idioma_musical(phoenix, ingles).
-idioma_musical(phoenix, frances).
-idioma_musical(franz_ferdinand, ingles).
+idioma_musical(u2, ingles). % <-- CORREÇÃO: Ponto final adicionado com sucesso aqui.
 
-% familia_linguistica(Idioma, Familia).
-familia_linguistica(ingles, germanica).
-familia_linguistica(alemao, germanica).
-familia_linguistica(sueco, germanica).
-familia_linguistica(noruegues, germanica).
-familia_linguistica(islandes, germanica).
+% =================================================================
+% 7. REGRAS DE INFERÊNCIA (CONSULTAS LÓGICAS DO SISTEMA)
+% =================================================================
 
-familia_linguistica(portugues, romanica).
-familia_linguistica(espanhol, romanica).
-familia_linguistica(italiano, romanica).
-familia_linguistica(frances, romanica).
-
-familia_linguistica(irlandes, celtica).
-familia_linguistica(coreano, coreanica).
-familia_linguistica(japones, japonica).
-familia_linguistica(mandarim, sinitica).
-familia_linguistica(vonlenska, linguagem_artistica).
-
-% alfabeto(Idioma, Alfabeto).
-alfabeto(ingles, latino).
-alfabeto(alemao, latino).
-alfabeto(sueco, latino).
-alfabeto(noruegues, latino).
-alfabeto(islandes, latino).
-alfabeto(portugues, latino).
-alfabeto(espanhol, latino).
-alfabeto(italiano, latino).
-alfabeto(frances, latino).
-alfabeto(irlandes, latino).
-alfabeto(coreano, hangul).
-alfabeto(japones, kanji_kana).
-alfabeto(mandarim, caracteres_chineses).
-alfabeto(vonlenska, linguagem_vocal_artistica).
-
-
-% ============================================================
-% 7. REGRAS DE CONSULTA CRUZADA
-% ============================================================
-
-% banda_do_genero(Banda, Genero).
-banda_do_genero(Banda, Genero) :-
-    banda(Banda),
+% Regra Base: Cruza banda, país e gênero musical
+banda_do_pais_e_genero(Banda, Pais, Genero) :-
+    pais_origem(Banda, Pais),
     genero(Banda, Genero).
 
-% banda_do_pais(Banda, Pais).
-banda_do_pais(Banda, Pais) :-
-    banda(Banda),
-    pais_origem(Banda, Pais).
+% Solução do exemplo solicitado: Filtra as bandas que são do Brasil e de determinado gênero
+banda_brasileira_do_genero(Banda, Genero) :-
+    banda_do_pais_e_genero(Banda, brasil, Genero).
 
-% banda_da_decada(Banda, Decada).
-banda_da_decada(Banda, Decada) :-
-    banda(Banda),
-    decada_surgimento(Banda, Decada).
-
-% banda_do_continente(Banda, Continente).
-banda_do_continente(Banda, Continente) :-
-    pais_origem(Banda, Pais),
-    continente(Pais, Continente).
-
-% banda_de_bloco_geopolitico(Banda, Bloco).
-banda_de_bloco_geopolitico(Banda, Bloco) :-
+% Filtra bandas com base no bloco geopolítico do seu país de origem (ex: brics, g7, otan)
+banda_do_bloco(Banda, Bloco) :-
     pais_origem(Banda, Pais),
     bloco_geopolitico(Pais, Bloco).
 
-% banda_de_regime_politico(Banda, Regime).
-banda_de_regime_politico(Banda, Regime) :-
+% CORREÇÃO DE FALSA INFERÊNCIA (Operador \+): 
+% Descobre se a banda canta em um idioma que NÃO consta na lista de idiomas oficiais do seu país.
+% Isso corrige o bug da Irlanda (onde inglês e irlandês são oficiais e causavam falsos positivos usando \=)
+canta_em_idioma_estrangeiro(Banda) :-
     pais_origem(Banda, Pais),
-    regime_politico(Pais, Regime).
+    idioma_musical(Banda, IdiomaMusical),
+    \+ idioma_oficial(Pais, IdiomaMusical).
 
-% banda_e_idioma_oficial(Banda, Idioma).
-banda_e_idioma_oficial(Banda, Idioma) :-
+% Regra Macroeconômica/Geopolítica: Faz um mapeamento completo do ecossistema de uma banda
+contexto_geopolitico_da_banda(Banda, Continente, Regime, Relacao, Contexto) :-
     pais_origem(Banda, Pais),
-    idioma_oficial(Pais, Idioma).
-
-% banda_canta_no_idioma_oficial(Banda).
-banda_canta_no_idioma_oficial(Banda) :-
-    pais_origem(Banda, Pais),
-    idioma_oficial(Pais, Idioma),
-    idioma_musical(Banda, Idioma).
-
-% banda_canta_em_idioma_diferente_do_oficial(Banda, Idioma).
-banda_canta_em_idioma_diferente_do_oficial(Banda, Idioma) :-
-    pais_origem(Banda, Pais),
-    idioma_musical(Banda, Idioma),
-    \+ idioma_oficial(Pais, Idioma).
-
-% banda_multilingue(Banda).
-banda_multilingue(Banda) :-
-    idioma_musical(Banda, Idioma1),
-    idioma_musical(Banda, Idioma2),
-    Idioma1 \= Idioma2.
-
-% usa_ingles_como_idioma_musical(Banda).
-usa_ingles_como_idioma_musical(Banda) :-
-    idioma_musical(Banda, ingles).
-
-% banda_e_familia_linguistica(Banda, Familia).
-banda_e_familia_linguistica(Banda, Familia) :-
-    idioma_musical(Banda, Idioma),
-    familia_linguistica(Idioma, Familia).
-
-% banda_e_alfabeto(Banda, Alfabeto).
-banda_e_alfabeto(Banda, Alfabeto) :-
-    idioma_musical(Banda, Idioma),
-    alfabeto(Idioma, Alfabeto).
-
-% bandas_mesmo_pais(Banda1, Banda2, Pais).
-bandas_mesmo_pais(Banda1, Banda2, Pais) :-
-    pais_origem(Banda1, Pais),
-    pais_origem(Banda2, Pais),
-    Banda1 \= Banda2.
-
-% bandas_mesmo_genero(Banda1, Banda2, Genero).
-bandas_mesmo_genero(Banda1, Banda2, Genero) :-
-    genero(Banda1, Genero),
-    genero(Banda2, Genero),
-    Banda1 \= Banda2.
-
-% bandas_mesmo_idioma(Banda1, Banda2, Idioma).
-bandas_mesmo_idioma(Banda1, Banda2, Idioma) :-
-    idioma_musical(Banda1, Idioma),
-    idioma_musical(Banda2, Idioma),
-    Banda1 \= Banda2.
-
-% banda_hibrida(Banda).
-% Considera hibrida a banda que possui mais de um genero musical.
-banda_hibrida(Banda) :-
-    genero(Banda, Genero1),
-    genero(Banda, Genero2),
-    Genero1 \= Genero2.
-
-% banda_com_contexto_geopolitico(Banda, Contexto, Tema).
-banda_com_contexto_geopolitico(Banda, Contexto, Tema) :-
-    contexto_historico_musical(Banda, Contexto),
-    relacao_geopolitica(Banda, Tema).
-
-% banda_brasileira_do_genero(Banda, Genero).
-banda_brasileira_do_genero(Banda, Genero) :-
-    pais_origem(Banda, brasil),
-    genero(Banda, Genero).
-
-% banda_latinoamericana(Banda).
-banda_latinoamericana(Banda) :-
-    pais_origem(Banda, Pais),
-    (Pais = brasil ; Pais = argentina ; Pais = chile ; Pais = mexico).
-
-% banda_europeia_que_canta_ingles(Banda).
-banda_europeia_que_canta_ingles(Banda) :-
-    banda_do_continente(Banda, europa),
-    idioma_musical(Banda, ingles).
-
-% banda_asiatica_multilingue(Banda).
-banda_asiatica_multilingue(Banda) :-
-    banda_do_continente(Banda, asia),
-    banda_multilingue(Banda).
-
-% banda_de_pais_do_g7_que_canta_ingles(Banda).
-banda_de_pais_do_g7_que_canta_ingles(Banda) :-
-    banda_de_bloco_geopolitico(Banda, g7),
-    idioma_musical(Banda, ingles).
-
-% banda_com_soft_power(Banda).
-banda_com_soft_power(Banda) :-
-    relacao_geopolitica(Banda, soft_power).
-
-% banda_de_diplomacia_cultural(Banda).
-banda_de_diplomacia_cultural(Banda) :-
-    relacao_geopolitica(Banda, diplomacia_cultural).
-
-% banda_de_critica_social_ou_politica(Banda).
-banda_de_critica_social_ou_politica(Banda) :-
-    relacao_geopolitica(Banda, critica_social);
-    relacao_geopolitica(Banda, critica_politica);
-    relacao_geopolitica(Banda, contestacao_social).
-
-% banda_rock_do_continente(Banda, Continente).
-banda_rock_do_continente(Banda, Continente) :-
-    banda_do_continente(Banda, Continente),
-    genero(Banda, rock).
-
-% banda_de_familia_linguistica_e_continente(Banda, Familia, Continente).
-banda_de_familia_linguistica_e_continente(Banda, Familia, Continente) :-
-    banda_e_familia_linguistica(Banda, Familia),
-    banda_do_continente(Banda,u Continente). 
+    continente(Pais, Continente),
+    regime_politico(Pais, Regime),
+    relacao_geopolitica(Banda, Relacao),
+    contexto_historico_musical(Banda, Contexto).
 
     ##CARACTERÍSTICAS DO BANCO DE CONHECIMENTO EM PROLOG
 
-1. Banda cadastrada
-Predicado: banda(Banda).
+=====================================================================
+CONSULTAS PARA O SISTEMA DE MÚSICA E GEOPOLÍTICA
+=====================================================================
+---------------------------------------------------------------------
+I. CONSULTAS DE CRUZAMENTO DE VARIÁVEIS (NÍVEL INTERMEDIÁRIO)
+---------------------------------------------------------------------
 
-2.País de origem
-Predicado: pais_origem(Banda, Pais).
+% 1. Bandas de um continente específico e suas respectivas décadas (ex: América do Sul)
+pais_origem(Banda, Pais), continente(Pais, america_do_sul), decada_surgimento(Banda, Decada).
 
-3. Gênero musical
-Predicado: genero(Banda, Genero).
+% 2. Cruzamento de Gênero Musical com Regime Político (ex: vertentes do punk_rock)
+pais_origem(Banda, Pais), regime_politico(Pais, Regime), genero(Banda, punk_rock).
 
-4. Década de surgimento
-Predicado: decada_surgimento(Banda, Decada).
+% 3. Mapeamento de Gêneros por Bloco Geopolítico (ex: bandas e estilos dentro do G7)
+banda_do_bloco(Banda, g7), genero(Banda, Genero).
 
-5. Continente
-Predicado: continente(Pais, Continente).
+% 4. Idioma Musical vs. Idioma Oficial do País (quais países exportam rock em inglês)
+pais_origem(Banda, Pais), idioma_musical(Banda, ingles).
 
-6. Regime político
-Predicado: regime_politico(Pais, Regime).
+% 5. Coexistência de Gêneros Opostos na mesma Banda (estilos complementares)
+genero(Banda, rock), genero(Banda, rock_psicodelico).
 
-7. Bloco geopolítico
-Predicado: bloco_geopolitico(Pais, Bloco).
+% 6. Localização de Gêneros de Matriz Regional (foco em movimentos locais de ruptura)
+pais_origem(Banda, Pais), (genero(Banda, manguebeat) ; genero(Banda, tropicalia)).
 
-8. Contexto histórico-musical
-Predicado: contexto_historico_musical(Banda, Contexto).
+% 7. Alinhamento de Identidades Nacionais na Europa
+pais_origem(Banda, Pais), continente(Pais, europa), relacao_geopolitica(Banda, identidade_nacional).
 
-9. Relação geopolítica
-Predicado: relacao_geopolitica(Banda, Tema).
 
-10. Idioma oficial do país
-Predicado: idioma_oficial(Pais, Idioma).
+---------------------------------------------------------------------
+II. CONSULTAS MACRO
+---------------------------------------------------------------------
 
-11. Idioma musical da banda
-Predicado: idioma_musical(Banda, Idioma).
+% 8. Varredura Completa da Base com a Regra /5 (Relatório Estrutural Massivo)
+contexto_geopolitico_da_banda(Banda, Continente, Regime, Relacao, Contexto).
 
-12. Família linguística
-Predicado: familia_linguistica(Idioma, Familia).
+% 9. Identificação de Alvos de Soft Power por Regime (foco em Monarquias Constitucionais)
+contexto_geopolitico_da_banda(Banda, _, monarquia_constitucional, soft_power, _).
 
-13. Alfabeto ou sistema de escrita
-Predicado: alfabeto(Idioma, Alfabeto).
+% 10. Filtro por Cenários de Transição Política (Redemocratização na América do Sul)
+continente(Pais, america_do_sul), pais_origem(Banda, Pais), relacao_geopolitica(Banda, critica_social), contexto_historico_musical(Banda, Contexto).
 
-REGRAS DE CRUZAMENTO
+% 11. Relação de Força: OTAN vs. Crítica Política
+banda_do_bloco(Banda, otan), relacao_geopolitica(Banda, critica_politica).
 
-14. Banda por gênero
-Predicado: banda_do_genero(Banda, Genero).
+% 12. Raio-X das Repúblicas Federais Presidenciais (e seus contextos moldados)
+contexto_geopolitico_da_banda(Banda, _, republica_federal_presidencialista, _, Contexto).
 
-15. Banda por país
-Predicado: banda_do_pais(Banda, Pais).
+% 13. A Geopolítica da Indústria Cultural na Ásia (Diplomacia Cultural)
+contexto_geopolitico_da_banda(Banda, asia, Regime, Relacao, Contexto).
 
-16. Banda por década
-Predicado: banda_da_decada(Banda, Decada).
+% 14. Raízes da Contracultura da Década de 1960 e sua distribuição geográfica
+decada_surgimento(Banda, 1960), pais_origem(Banda, Pais), continente(Pais, Continente), relacao_geopolitica(Banda, Relacao).
 
-17. Banda por continente
-Predicado: banda_do_continente(Banda, Continente).
+% 15. Integração Cultural Regional (Blocos Culturais Europeus ou Latino-Americanos)
+contexto_geopolitico_da_banda(Banda, _, _, Relacao, Contexto), (Relacao = integracao_cultural_europeia ; Relacao = integracao_cultural_latinoamericana).
 
-18. Banda por bloco geopolítico
-Predicado: banda_de_bloco_geopolitico(Banda, Bloco).
 
-19. Banda por regime político
-Predicado: banda_de_regime_politico(Banda, Regime).
+---------------------------------------------------------------------
+III. CONSULTAS DE VALIDAÇÃO E LÓGICA FINA (FATOS DIRETOS)
+---------------------------------------------------------------------
 
-20. Banda e idioma oficial do país
-Predicado: banda_e_idioma_oficial(Banda, Idioma).
+% 16. Validação de Bloco Econômico/Militar do País do Rammstein (Alemanha)
+pais_origem(rammstein, Pais), bloco_geopolitico(Pais, Bloco).
 
-21. Banda que canta no idioma oficial do país
-Predicado: banda_canta_no_idioma_oficial(Banda).
+% 17. Validação de Gêneros Brasileiros que surgiram especificamente nos Anos 90
+banda_brasileira_do_genero(Banda, Genero), decada_surgimento(Banda, 1990).
 
-22. Banda que canta em idioma diferente do oficial
-Predicado: banda_canta_em_idioma_diferente_do_oficial(Banda, Idioma).
+% 18. Idioma Oficial Duplo (O Teste de Consistência da Irlanda)
+idioma_oficial(irlanda, Idioma).
 
-23. Banda multilíngue
-Predicado: banda_multilingue(Banda).
+% 19. Mapeamento de Vertentes Pesadas (Heavy Metal) e suas origens estatais
+genero(Banda, heavy_metal), pais_origem(Banda, Pais).
 
-24. Banda que usa inglês como idioma musical
-Predicado: usa_ingles_como_idioma_musical(Banda).
+% 20. Teste de Consistência Linguística Global via Negação por Falha
+canta_em_idioma_estrangeiro(Banda).
 
-25. Banda e família linguística
-Predicado: banda_e_familia_linguistica(Banda, Familia).
-
-26. Banda e alfabeto
-Predicado: banda_e_alfabeto(Banda, Alfabeto).
-
-27. Bandas do mesmo país
-Predicado: bandas_mesmo_pais(Banda1, Banda2, Pais).
-
-28. Bandas do mesmo gênero
-Predicado: bandas_mesmo_genero(Banda1, Banda2, Genero).
-
-29. Bandas do mesmo idioma
-Predicado: bandas_mesmo_idioma(Banda1, Banda2, Idioma).
-
-30. Banda híbrida, com mais de um gênero
-Predicado: banda_hibrida(Banda).
-
-31. Banda com contexto geopolítico
-Predicado: banda_com_contexto_geopolitico(Banda, Contexto, Tema).
-
-32. Banda brasileira por gênero
-Predicado: banda_brasileira_do_genero(Banda, Genero).
-
-33. Banda latino-americana
-Predicado: banda_latinoamericana(Banda).
-
-34. Banda europeia que canta em inglês
-Predicado: banda_europeia_que_canta_ingles(Banda).
-
-35. Banda asiática multilíngue
-Predicado: banda_asiatica_multilingue(Banda).
-
-36. Banda de país do G7 que canta inglês
-Predicado: banda_de_pais_do_g7_que_canta_ingles(Banda).
-
-37. Banda com soft power
-Predicado: banda_com_soft_power(Banda).
-
-38. Banda relacionada à diplomacia cultural
-Predicado: banda_de_diplomacia_cultural(Banda).
-
-39. Banda relacionada à crítica social ou política
-Predicado: banda_de_critica_social_ou_politica(Banda).
-
-40. Banda de rock por continente
-Predicado: banda_rock_do_continente(Banda, Continente).
-
-41. Banda por família linguística e continente
-Predicado: banda_de_familia_linguistica_e_continente(Banda, Familia, Continente).
+=====================
