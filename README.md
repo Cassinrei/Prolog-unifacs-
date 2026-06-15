@@ -1,8 +1,36 @@
 # Prolog-unifacs-
 Prolog A3
 % =================================================================
-% BASE DE CONHECIMENTO: BANDAS, GEOPOLÍTICA E LINGUAGENS
+% SISTEMA ESPECIALISTA: Musica, Geopolitica e Linguagem
 % =================================================================
+% banda(_).
+% pais_origem(_).
+% genero(_).
+% decada_surgimento(_).
+% continente(_).
+% regime_politico(_).
+% bloco_geopolitico(_).
+% contexto_historico_musical(_).
+% relacao_geopolitica(_).
+% idioma_oficial(_).
+% idioma_musical(_).
+% familia_linguistica(_).
+% alfabeto(_).
+% 
+% 
+% 
+% 
+% pais_origem(Banda, Pais),
+% genero(Banda, Genero),
+% decada_surgimento(Banda, Decada),
+% continente(Pais, Continente),
+% regime_politico(Pais, Regime),
+% bloco_geopolitico(Pais, Bloco),
+% contexto_historico_musical(Banda, Contexto),
+% relacao_geopolitica(Banda, Relacao),
+% idioma_musical(Banda, IdiomaMusical),
+% familia_linguistica(IdiomaMusical, FamiliaLing),
+% alfabeto_do_idioma(IdiomaMusical, Alfabeto).
 
 % -----------------------------------------------------------------
 % 1. BANDAS
@@ -513,6 +541,7 @@ bloco_geopolitico(franca, g7).
 bloco_geopolitico(franca, otan).
 bloco_geopolitico(escocia, otan).
 
+% contexto_historico_musical(Banda, Contexto).
 contexto_historico_musical(beatles, expansao_cultural_britanica).
 contexto_historico_musical(rolling_stones, contracultura_anos_60).
 contexto_historico_musical(queen, cultura_pop_britanica_dos_anos_70).
@@ -535,6 +564,7 @@ contexto_historico_musical(maneskin, nova_visibilidade_da_musica_italiana_na_eur
 contexto_historico_musical(abba, europop_e_projecao_cultural_sueca).
 contexto_historico_musical(daft_punk, musica_eletronica_francesa_globalizada).
 
+% relacao_geopolitica(Banda, Consequencia).
 relacao_geopolitica(beatles, soft_power).
 relacao_geopolitica(queen, soft_power).
 relacao_geopolitica(pink_floyd, critica_social).
@@ -596,35 +626,68 @@ idioma_musical(blur, ingles).
 idioma_musical(arctic_monkeys, ingles).
 idioma_musical(muse, ingles).
 idioma_musical(gorillaz, ingles).
-idioma_musical(u2, ingles). % <-- CORREÇÃO: Ponto final adicionado com sucesso aqui.
+idioma_musical(u2, ingles).
+
+% -----------------------------------------------------------------
+% 6.1. CLASSIFICAÇÃO DAS FAMÍLIAS LINGUÍSTICAS
+% -----------------------------------------------------------------
+% familia_linguistica(Idioma, Familia).
+familia_linguistica(ingles, germanica).
+familia_linguistica(alemao, germanica).
+familia_linguistica(noruegues, germanica).
+familia_linguistica(sueco, germanica).
+familia_linguistica(islandes, germanica).
+familia_linguistica(irlandes, celtica).
+familia_linguistica(portugues, romanica).
+familia_linguistica(espanhol, romanica).
+familia_linguistica(italiano, romanica).
+familia_linguistica(frances, romanica).
+familia_linguistica(coreano, coreanica).
+
+% -----------------------------------------------------------------
+% 6.2. SISTEMAS DE ESCRITA / ALFABETOS
+% -----------------------------------------------------------------
+% alfabeto_do_idioma(Idioma, Alfabeto).
+alfabeto_do_idioma(ingles, latino).
+alfabeto_do_idioma(alemao, latino).
+alfabeto_do_idioma(noruegues, latino).
+alfabeto_do_idioma(sueco, latino).
+alfabeto_do_idioma(islandes, latino).
+alfabeto_do_idioma(irlandes, latino).
+alfabeto_do_idioma(portugues, latino).
+alfabeto_do_idioma(espanhol, latino).
+alfabeto_do_idioma(italiano, latino).
+alfabeto_do_idioma(frances, latino).
+alfabeto_do_idioma(coreano, hangul).
 
 % =================================================================
-% 7. REGRAS DE INFERÊNCIA (CONSULTAS LÓGICAS DO SISTEMA)
+% 7. REGRAS DE INFERÊNCIA GENÉRICAS E UNIVERSAIS
 % =================================================================
 
-% Regra Base: Cruza banda, país e gênero musical
+% Rule 1: Mapeamento Genérico de Território, Origem e Estilo
 banda_do_pais_e_genero(Banda, Pais, Genero) :-
     pais_origem(Banda, Pais),
     genero(Banda, Genero).
 
-% Solução do exemplo solicitado: Filtra as bandas que são do Brasil e de determinado gênero
-banda_brasileira_do_genero(Banda, Genero) :-
-    banda_do_pais_e_genero(Banda, brasil, Genero).
-
-% Filtra bandas com base no bloco geopolítico do seu país de origem (ex: brics, g7, otan)
-banda_do_bloco(Banda, Bloco) :-
+% Rule 2: Localização Espaço-Temporal Genérica
+banda_por_continente_e_decada(Banda, Continente, Decada) :-
     pais_origem(Banda, Pais),
-    bloco_geopolitico(Pais, Bloco).
+    continente(Pais, Continente),
+    decada_surgimento(Banda, Decada).
 
-% CORREÇÃO DE FALSA INFERÊNCIA (Operador \+): 
-% Descobre se a banda canta em um idioma que NÃO consta na lista de idiomas oficiais do seu país.
-% Isso corrige o bug da Irlanda (onde inglês e irlandês são oficiais e causavam falsos positivos usando \=)
+% Rule 3: Alinhamento Geopolítico Institucional
+banda_por_bloco_e_regime(Banda, Bloco, Regime) :-
+    pais_origem(Banda, Pais),
+    bloco_geopolitico(Pais, Bloco),
+    regime_politico(Pais, Regime).
+
+% Rule 4: Anomalia Linguística Global (Negação por Falha)
 canta_em_idioma_estrangeiro(Banda) :-
     pais_origem(Banda, Pais),
     idioma_musical(Banda, IdiomaMusical),
     \+ idioma_oficial(Pais, IdiomaMusical).
 
-% Regra Macroeconômica/Geopolítica: Faz um mapeamento completo do ecossistema de uma banda
+% Rule 5: Síntese Histórico-Geopolítica Completa
 contexto_geopolitico_da_banda(Banda, Continente, Regime, Relacao, Contexto) :-
     pais_origem(Banda, Pais),
     continente(Pais, Continente),
@@ -632,6 +695,55 @@ contexto_geopolitico_da_banda(Banda, Continente, Regime, Relacao, Contexto) :-
     relacao_geopolitica(Banda, Relacao),
     contexto_historico_musical(Banda, Contexto).
 
+% Rule 6: Afinidade Linguística por Família
+banda_canta_familia_do_pais(Banda, Pais, Familia) :-
+    idioma_musical(Banda, Idioma),
+    familia_linguistica(Idioma, Familia),
+    idioma_oficial(Pais, IdiomaOficial),
+    familia_linguistica(IdiomaOficial, Familia).
+
+% Rule 7: Conexão de Alfabeto / Sistema de Escrita
+banda_usa_alfabeto_do_pais(Banda, Pais, Alfabeto) :-
+    idioma_musical(Banda, IdiomaBanda),
+    alfabeto_do_idioma(IdiomaBanda, Alfabeto),
+    idioma_oficial(Pais, IdiomaPais),
+    alfabeto_do_idioma(IdiomaPais, Alfabeto).
+
+% Rule 8: Mapeamento por Gênero e Década
+% Descobre quais bandas de um determinado estilo surgiram em uma época específica.
+banda_por_genero_e_decada(Banda, Genero, Decada) :-
+    genero(Banda, Genero),
+    decada_surgimento(Banda, Decada).
+
+% Rule 9: Mapeamento de Geopolítica na Linha do Tempo
+% Cruza a década de surgimento com o regime político ou bloco econômico do país de origem.
+banda_por_regime_e_decada(Banda, Regime, Decada) :-
+    pais_origem(Banda, Pais),
+    regime_politico(Pais, Regime),
+    decada_surgimento(Banda, Decada).
+
+% Rule 10: Mapeamento de Impacto Social por Década
+% Relaciona o contexto histórico e a relação geopolítica com a época em que a banda nasceu.
+impacto_por_decada(Banda, Contexto, Relacao, Decada) :-
+    contexto_historico_musical(Banda, Contexto),
+    relacao_geopolitica(Banda, Relacao),
+    decada_surgimento(Banda, Decada).
+
+% Rule 11: Relatório Consolidado de Todos os Fatos de uma Banda
+% Coleta todas as informações artísticas, históricas, geopolíticas e linguísticas de uma entidade.
+ficha_completa_da_banda(Banda, Pais, Genero, Decada, Continente, Regime, Bloco, Contexto, Relacao, IdiomaMusical, FamiliaLing, Alfabeto) :-
+    pais_origem(Banda, Pais),
+    genero(Banda, Genero),
+    decada_surgimento(Banda, Decada),
+    continente(Pais, Continente),
+    regime_politico(Pais, Regime),
+    bloco_geopolitico(Pais, Bloco),
+    contexto_historico_musical(Banda, Contexto),
+    relacao_geopolitica(Banda, Relacao),
+    idioma_musical(Banda, IdiomaMusical),
+    familia_linguistica(IdiomaMusical, FamiliaLing),
+    alfabeto_do_idioma(IdiomaMusical, Alfabeto).
+    
     ##CARACTERÍSTICAS DO BANCO DE CONHECIMENTO EM PROLOG
 
 =====================================================================
